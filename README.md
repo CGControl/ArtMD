@@ -47,7 +47,7 @@ ArtMD ships with a drop-in [`skills/artmd/SKILL.md`](skills/artmd/SKILL.md) so y
 
 ```bash
 # Install the ArtMD Agent Skill into Claude Code / Cursor / Codex
-git clone https://github.com/cjj2915761288-cyber/ArtMD.git && cp -r ArtMD/skills/artmd ~/.claude/skills/artmd
+git clone https://github.com/CGControl/ArtMD.git && cp -r ArtMD/skills/artmd ~/.claude/skills/artmd
 ```
 
 *(For Cursor / Antigravity / OpenClaw, copy `ArtMD/skills/artmd` into your workspace or global `skills/` directory.)*

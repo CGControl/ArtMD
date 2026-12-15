@@ -44,7 +44,7 @@
 仓库已内置标准 [`skills/artmd/SKILL.md`](skills/artmd/SKILL.md)，一行命令即可让你的 AI Agent 严格按 ArtMD 12 域词典编写、裁剪与编译生图提示词：
 
 ```bash
-git clone https://github.com/cjj2915761288-cyber/ArtMD.git && cp -r ArtMD/skills/artmd ~/.claude/skills/artmd
+git clone https://github.com/CGControl/ArtMD.git && cp -r ArtMD/skills/artmd ~/.claude/skills/artmd
 ```
 
 ---

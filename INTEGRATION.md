@@ -1,7 +1,7 @@
 # ArtMD 外部软件接入与编译器使用指南（Integration Guide）
 
 > 本文档面向需要接入 **ArtMD v1.0 词典与编译器** 的外部软件（Python 后端、Node/TS 服务、前端展示端或其他 AI Agent）。
-> 仓库地址：`D:\VibeCoding\02_独立应用与工具\ArtMD` ｜ GitHub：`https://github.com/cjj2915761288-cyber/ArtMD`
+> 仓库地址：`D:\VibeCoding\02_独立应用与工具\ArtMD` ｜ GitHub：`https://github.com/CGControl/ArtMD`
 
 ---
 
